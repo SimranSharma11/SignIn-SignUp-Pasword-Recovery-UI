@@ -1,0 +1,40 @@
+<div class="sp-hr-card">
+  <div class="sp-hr-card-header">
+    <div class="sp-hr-tabs">
+      <button class="sp-hr-tab-btn sp-hr-active" data-target="signin">Sign In</button>
+      <button class="sp-hr-tab-btn" data-target="signup">Sign Up</button>
+      <button class="sp-hr-tab-btn" data-target="recover">Password recovery</button>
+    </div>
+    <h2 class="sp-hr-title">Sign In</h2>
+    <p class="sp-hr-small">Use your credentials to sign in.</p>
+  </div>
+
+  <form id="signin-form" class="sp-hr-form" novalidate>
+    <label class="sp-hr-field">
+      <span class="sp-hr-label">Email</span>
+      <input class="sp-hr-input" id="signin-email" name="email" placeholder="you@example.com" required type="email" />
+      <span class="sp-hr-error" id="err-signin-email"></span>
+    </label>
+
+    <label class="sp-hr-field">
+      <span class="sp-hr-label">Password</span>
+      <input class="sp-hr-input" id="signin-password" name="password" type="password" required minlength="6" />
+      <span class="sp-hr-error" id="err-signin-password"></span>
+    </label>
+
+    <label class="sp-hr-checkbox">
+      <input type="checkbox" id="signin-remember" />
+      Remember me
+    </label>
+
+    <div class="sp-hr-actions">
+      <button type="submit" class="sp-hr-btn sp-hr-primary">Sign In</button>
+      <button type="button" id="btn-google" class="sp-hr-btn">Sign in with Google</button>
+    </div>
+  </form>
+
+  <div class="sp-hr-footer">
+    Forgot password? <a href="#" id="link-recover">Recover</a><br />
+    Don't have an account? <a href="#" id="link-signup">Sign up</a>
+  </div>
+</div>

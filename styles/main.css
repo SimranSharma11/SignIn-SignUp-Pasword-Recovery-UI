@@ -1,0 +1,222 @@
+/* Component prefixed styles: sp-hr- */
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+body,
+html {
+  height: 100%;
+  margin: 0;
+  background: linear-gradient(135deg, #e6fbff, #dbe8ff 45%, #f7fbff);
+}
+
+.sp-hr-app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sp-hr-container {
+  width: 100%;
+  max-width: 1100px;
+  background: transparent;
+  display: flex;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* left card */
+.sp-hr-left-card {
+  flex: 0 0 420px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  margin: 28px;
+}
+
+.sp-hr-card {
+  width: 100%;
+}
+
+.sp-hr-card-header {
+  margin-bottom: 8px;
+}
+
+.sp-hr-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.sp-hr-tab-btn {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.sp-hr-tab-btn.sp-hr-active {
+  background: linear-gradient(90deg, #e8f7ff, #eef3ff);
+  border-color: #cfe7ff;
+  box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.02);
+}
+
+.sp-hr-title {
+  margin: 6px 0 2px;
+  color: #123;
+  font-size: 20px;
+}
+
+.sp-hr-small {
+  margin: 0 0 14px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.sp-hr-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sp-hr-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.sp-hr-label {
+  font-size: 13px;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.sp-hr-input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e6eef8;
+  background: #fff;
+  outline: none;
+  font-size: 14px;
+}
+
+.sp-hr-input:focus {
+  border-color: #74b9ff;
+  box-shadow: 0 6px 18px rgba(116, 185, 255, 0.12);
+}
+
+.sp-hr-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #374151;
+}
+
+.sp-hr-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.sp-hr-btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  background: #fff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.sp-hr-primary {
+  background: linear-gradient(90deg, #0ea5e9, #4f46e5);
+  color: white;
+  border: 0;
+  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.12);
+}
+
+.sp-hr-footer {
+  margin-top: 12px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.sp-hr-error {
+  color: #ef4444;
+  font-size: 12px;
+  height: 14px;
+  margin-top: 6px;
+}
+
+/* right hero */
+.sp-hr-hero {
+  flex: 1;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 30px;
+  position: relative;
+}
+
+.sp-hr-hero-inner {
+  max-width: 460px;
+  text-align: left;
+}
+
+.sp-hr-logo {
+  font-weight: 800;
+  font-size: 28px;
+  color: #0ea5e9;
+  margin-bottom: 8px;
+}
+
+.sp-hr-hero h1 {
+  font-size: 24px;
+  margin: 0 0 8px;
+  color: #0b3b6f;
+}
+
+.sp-hr-hero-sub {
+  color: #475569;
+  margin-bottom: 18px;
+}
+
+.sp-hr-hero-illustration {
+  height: 180px;
+  border-radius: 12px;
+  border: 1px dashed rgba(15, 23, 42, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .sp-hr-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sp-hr-left-card {
+    margin: 18px;
+    width: 92%;
+  }
+
+  .sp-hr-hero {
+    display: none;
+  }
+}
+
+.login-img {
+  margin-top: 150px;
+  ;
+}
