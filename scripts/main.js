@@ -1,4 +1,3 @@
-
 const mountEl = document.getElementById('auth-mount');
 
 const components = {
@@ -30,6 +29,9 @@ function attachHandlers() {
 
   const signupForm = document.getElementById('signup-form');
   if (signupForm) {
+    // Hide all error spans initially
+    signupForm.querySelectorAll('.sp-hr-error').forEach(span => span.style.display = 'none');
+
     signupForm.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       clearSignupErrors();
@@ -59,6 +61,8 @@ function attachHandlers() {
 
   const signinForm = document.getElementById('signin-form');
   if (signinForm) {
+    signinForm.querySelectorAll('.sp-hr-error').forEach(span => span.style.display = 'none');
+
     signinForm.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       clearSigninErrors();
@@ -79,6 +83,8 @@ function attachHandlers() {
 
   const recoverForm = document.getElementById('recover-form');
   if (recoverForm) {
+    recoverForm.querySelectorAll('.sp-hr-error').forEach(span => span.style.display = 'none');
+
     recoverForm.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       const email = recoverForm.querySelector('#recover-email').value.trim();
@@ -115,12 +121,21 @@ function attachHandlers() {
 }
 
 function clearSignupErrors() {
-  ['err-username', 'err-email', 'err-country', 'err-password'].forEach(id => { const el = document.getElementById(id); if (el) el.textContent = ''; });
+  ['err-username', 'err-email', 'err-country', 'err-password'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.textContent = ''; el.style.display = 'none'; }
+  });
 }
 function clearSigninErrors() {
-  ['err-signin-email', 'err-signin-password'].forEach(id => { const el = document.getElementById(id); if (el) el.textContent = ''; });
+  ['err-signin-email', 'err-signin-password'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.textContent = ''; el.style.display = 'none'; }
+  });
 }
-function showErr(id, msg) { const el = document.getElementById(id); if (el) el.textContent = msg; }
+function showErr(id, msg) {
+  const el = document.getElementById(id);
+  if (el) { el.textContent = msg; el.style.display = 'block'; }
+}
 
 // Fake API simulation
 const fakeApi = {
@@ -145,7 +160,6 @@ const fakeApi = {
       setTimeout(() => resolve({ ok: true, email }), 600);
     });
   },
-  // Demonstration of other simulated endpoint
   getUserResume() {
     return new Promise((resolve) => {
       setTimeout(() => resolve({ name: 'Demo User', email: 'demo@example.com', roles: ['user'] }), 400);

@@ -29,13 +29,13 @@ html {
   box-shadow: 0 6px 30px rgba(15, 23, 42, 0.08);
 }
 
-/* left card */
 .sp-hr-left-card {
   flex: 0 0 420px;
   padding: 28px;
   background: rgba(255, 255, 255, 0.95);
   border-radius: 12px;
   margin: 28px;
+  min-height: 600px;
 }
 
 .sp-hr-card {
@@ -169,6 +169,8 @@ html {
 .sp-hr-hero-inner {
   max-width: 460px;
   text-align: left;
+  position: absolute;
+  top: 100px;
 }
 
 .sp-hr-logo {
@@ -199,7 +201,6 @@ html {
   color: #94a3b8;
 }
 
-/* responsive */
 @media (max-width: 900px) {
   .sp-hr-container {
     flex-direction: column;
@@ -219,4 +220,16 @@ html {
 .login-img {
   margin-top: 150px;
   ;
+}
+
+.sp-hr-error {
+  display: none;
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  display: block;
+}
+
+.sp-hr-field.error .sp-hr-error {
+  display: block;
 }
