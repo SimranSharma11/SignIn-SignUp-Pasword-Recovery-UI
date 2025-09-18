@@ -35,7 +35,7 @@ html {
   background: rgba(255, 255, 255, 0.95);
   border-radius: 12px;
   margin: 28px;
-  min-height: 600px;
+  min-height: 608px;
 }
 
 .sp-hr-card {
@@ -170,7 +170,7 @@ html {
   max-width: 460px;
   text-align: left;
   position: absolute;
-  top: 100px;
+  top: -15px;
 }
 
 .sp-hr-logo {
@@ -232,4 +232,16 @@ html {
 
 .sp-hr-field.error .sp-hr-error {
   display: block;
+}
+
+.sp-hr-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+}
+
+.sp-hr-image-container img {
+  max-width: 100%;
+  height: auto;
 }
